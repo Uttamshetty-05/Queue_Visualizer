@@ -35,6 +35,7 @@ button {
 
 button:hover {
     background: #0056b3;
+    
 }
 
 #message {
@@ -55,6 +56,7 @@ button:hover {
     font-size: 20px;
     font-weight: bold;
     margin: 10px;
+    align-items:center;
 }
 
 #queue {
